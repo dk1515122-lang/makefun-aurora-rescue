@@ -1,0 +1,4 @@
+html,body{margin:0;height:100%;background:#071426;overflow:hidden;font-family:Georgia,serif}
+#stage{height:100%;display:grid;place-items:center;background:radial-gradient(circle at 50% 30%,#17365d,#050d1c 70%)}
+canvas{width:min(100vw,177.78vh);height:min(56.25vw,100vh);display:block;box-shadow:0 24px 80px #000a}
+#help{position:fixed;left:50%;bottom:8px;transform:translateX(-50%);color:#d8ecff99;font:12px system-ui;letter-spacing:.04em;pointer-events:none;text-shadow:0 1px 4px #000}
